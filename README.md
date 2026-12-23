@@ -27,7 +27,7 @@ Department of Computer Science, KPR Institute of Engineering and Technology, Coi
 | 6 | Handle an emergency request | `emergencyRequest()` |
 | 7 | Exit | |
 
-## Requirements
+## Requirement
 
 - Windows
 - Dev-C++ with GCC, or any standard C compiler
